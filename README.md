@@ -63,3 +63,4 @@ The current milestone record and roadmap are in [`docs/`](./docs/).
 ## Disclaimer
 
 This project uses QEMU and OVMF for learning and experimentation. It does not fully emulate real AMD EPYC hardware, AGESA, physical DRAM ECC behavior, hardware RAS injection, or BMC/IPMI interactions.
+# QEMU
