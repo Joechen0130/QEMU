@@ -1,0 +1,9 @@
+Python 3.12.3
+NASM version 2.16.01
+
+Intel ACPI Component Architecture
+ASL+ Optimizing Compiler/Disassembler version 20230628
+Copyright (c) 2000 - 2023 Intel Corporation
+
+QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.20)
+Copyright (c) 2003-2023 Fabrice Bellard and the QEMU Project developers

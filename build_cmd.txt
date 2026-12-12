@@ -1,0 +1,17 @@
+cd ~/uefi/edk2
+
+. edksetup.sh
+
+build \
+  -a X64 \
+  -t GCC \
+  -p OvmfPkg/OvmfPkgX64.dsc
+
+
+
+#start QEMU
+qemu-system-x86_64 \
+  -machine q35 \
+  -m 2048 \
+  -drive if=pflash,format=raw,readonly=on,file=Build/OvmfX64/DEBUG_GCC/FV/OVMF_CODE.fd \
+  -drive if=pflash,format=raw,file=$HOME/uefi/vars/OVMF_VARS.fd
